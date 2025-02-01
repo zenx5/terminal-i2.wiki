@@ -3,3 +3,7 @@ Esta es una herramienta para crear menús interactivos para la **Terminal**, y p
 
 En esta Wiki puedes conseguir toda la ayuda necesaria para agregarla terminal-i2 a tu proyecto.
 
+## Contenido
+* [¿Cómo usar createMenu?](https://github.com/zenx5/terminal-i2/wiki/%C2%BFC%C3%B3mo-usar-createMenu%3F)
+* [Texto a color](https://github.com/zenx5/terminal-i2/wiki/Texto-a-Color)
+
